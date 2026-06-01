@@ -1,0 +1,256 @@
+
+
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Subjekty fin. trhu</title>
+    <meta charset="utf-8">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    
+    <meta http-equiv="Expires" content="0">    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link rel="stylesheet" href="/static/fa/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="/static/datatables.min.css"/>
+    <link rel="stylesheet" type="text/css" href="/static/Bootstrap-4-4.6.0/css/bootstrap.css"/>
+	    
+    <script src="/static/popper.js-1.0.4/popper.js"></script>    
+    <script type="text/javascript" src="/static/datatables.min.js"></script>
+    <script src="/static/jquery-ui/jquery-ui.min.js"></script>
+    <script src="/static/jquery-ui/i18n/datepicker-sk.js"></script>
+	<script type="text/javascript" src="/static/jquery.cookies.js"></script>    
+    <script type="text/javascript" src="/static/nbs.js"></script>
+    <link rel="shortcut icon" type="image/x-icon" href="/static/icon/favicon.ico" />
+    <link rel="stylesheet" href="/static/jquery-ui/jquery-ui.min.css">
+    <link href="/static/nbs.css" rel="stylesheet">    
+    <link href="/static/subjekty.css" rel="stylesheet">    
+  </head>
+  <body>
+	
+    
+	<form id="set_lang_frm" action="/sk/set_language/"  method="post"><input type="hidden" name="csrfmiddlewaretoken" value="iJ6mKWDh76AxDAMoqT1JzShYbkww9LSGxXDamECqQ027LwZagFASFKC3xq9IorVo">
+	<input name="next" type="hidden" value="/sk/">
+	<input name="language" type="hidden" value="en"/>
+	</form>	
+	<form id="set_other_options">
+	
+ 	<nav class="navbar navbar-expand-md my-0 py-0 px-4 sticky-top">
+        <a class="navbar-brand bg-white" href="https://www.nbs.sk"><img src="/static/logo_nbs.png"/></a>
+        <ul class="navbar-nav mb-auto mt-2 ml-auto px-4 bg-white">
+        
+		
+	        <li lass="nav-item"><a class="nav-link" href="/info">Databáza na stiahnutie</a></li>
+	        
+	        <li lass="nav-item"><a class="nav-link" href="https://www.nbs.sk/sk/o-narodnej-banke/kontakty" target="_blank">Kontakty</a></li>
+	        
+        
+        <li lass="nav-item"><a class="nav-link" href="javascript:void(0)" onclick="set_language()"><span class="langset">English</span></a></li>
+		
+        
+        </ul>
+    </nav>
+
+    </form>
+	<div class="container" style="margin-bottom: 5em;">
+      
+	<noscript>	
+	<p style="color:red; font-style: bold; text-align: center; width:100%;">
+	    Upozornenie: Vaša verzia prehliadača nepodporuje JavaScript, stránku nie je možné správne načítať.
+	</p>
+	</noscript>
+	<p id="ObsBrows" style="display:none; color:red; font-style: bold;; text-align: center; width:100%;">
+	    Upozornenie: Používate zastaralú verziu prehliadača, stránku nie je možné správne načítať.
+	</p>		
+	<div class='search-header w-100 pb-4 sticky-top'>
+	<p class="h2"><a href="/" class="bg-white pr-4" style="font-size:122%;">Subjekty finančného trhu</a></p>	
+	<form id="searchForm" class="d-flex w-100" method="GET" action='/search'>
+		<div class="d-flex w-100">
+		    <input type="text" class="form-control" placeholder="IČO, obchodné meno alebo iné označenie subjektu. Minimálne 3 znaky." aria-label="Search" aria-describedby="basic-addon2" name="q" value="">
+		</div>
+	    <button class="btn btn-primary ml-4 text-nowrap" type="button" id="searchButton"><i class="fas fa-search" aria-hidden="true"></i> Vyhľadať</button>
+	</form>
+	</div>
+
+	
+   
+	  
+	  <div class="tab-pane fade show active" id="ft-prehlad" role="tabpanel" aria-labelledby="ft-prehlad-tab">	    
+		
+					    
+		    <div class="row">
+		    
+			<div class="col-sm-4 px-1">
+			<div class="p-2 panel panel-default text-center clearfix sektor-panel sektor-panel1" data-sektor="930">
+			  <div class="p-4 panel-heading sektor-panel sektor-panel1" data-sektor="930">
+			  <h4>BANKOVNÍCTVO, PLATOBNÉ SLUŽBY A ELEKTRONICKÉ PENIAZE</h4>
+			  </div>
+			</div>
+			</div>
+			
+		
+			
+			<div class="col-sm-4 px-1">
+			<div class="p-2 panel panel-default text-center clearfix sektor-panel sektor-panel2" data-sektor="985">
+			  <div class="p-4 panel-heading sektor-panel sektor-panel2" data-sektor="985">
+			  <h4>POISŤOVNÍCTVO</h4>
+			  </div>
+			</div>
+			</div>
+			
+		
+			
+			<div class="col-sm-4 px-1">
+			<div class="p-2 panel panel-default text-center clearfix sektor-panel sektor-panel3" data-sektor="1005">
+			  <div class="p-4 panel-heading sektor-panel sektor-panel3" data-sektor="1005">
+			  <h4>TRH CENNÝCH PAPIEROV</h4>
+			  </div>
+			</div>
+			</div>
+					    
+		    </div>
+		    
+		
+					    
+		    <div class="row">
+		    
+			<div class="col-sm-4 px-1">
+			<div class="p-2 panel panel-default text-center clearfix sektor-panel sektor-panel4" data-sektor="1059">
+			  <div class="p-4 panel-heading sektor-panel sektor-panel4" data-sektor="1059">
+			  <h4>KOLEKTÍVNE INVESTOVANIE</h4>
+			  </div>
+			</div>
+			</div>
+			
+		
+			
+			<div class="col-sm-4 px-1">
+			<div class="p-2 panel panel-default text-center clearfix sektor-panel sektor-panel5" data-sektor="1105">
+			  <div class="p-4 panel-heading sektor-panel sektor-panel5" data-sektor="1105">
+			  <h4>DÔCHODKOVÉ SPORENIE</h4>
+			  </div>
+			</div>
+			</div>
+			
+		
+			
+			<div class="col-sm-4 px-1">
+			<div class="p-2 panel panel-default text-center clearfix sektor-panel sektor-panel6" data-sektor="1120">
+			  <div class="p-4 panel-heading sektor-panel sektor-panel6" data-sektor="1120">
+			  <h4>FINANČNÉ SPROSTREDKOVANIE A PORADENSTVO</h4>
+			  </div>
+			</div>
+			</div>
+					    
+		    </div>
+		    
+		
+					    
+		    <div class="row">
+		    
+			<div class="col-sm-4 px-1">
+			<div class="p-2 panel panel-default text-center clearfix sektor-panel sektor-panel7" data-sektor="1414">
+			  <div class="p-4 panel-heading sektor-panel sektor-panel7" data-sektor="1414">
+			  <h4>TRH KRYPTOAKTÍV</h4>
+			  </div>
+			</div>
+			</div>
+			
+		
+			
+			<div class="col-sm-4 px-1">
+			<div class="p-2 panel panel-default text-center clearfix sektor-panel sektor-panel8" data-sektor="1170">
+			  <div class="p-4 panel-heading sektor-panel sektor-panel8" data-sektor="1170">
+			  <h4>SPRÁVCOVIA ÚVEROV, NEBANKOVÍ VERITELIA</h4>
+			  </div>
+			</div>
+			</div>
+			
+		
+			
+			<div class="col-sm-4 px-1">
+			<div class="p-2 panel panel-default text-center clearfix sektor-panel sektor-panel9" data-sektor="1179">
+			  <div class="p-4 panel-heading sektor-panel sektor-panel9" data-sektor="1179">
+			  <h4>DEVÍZOVÉ MIESTA</h4>
+			  </div>
+			</div>
+			</div>
+					    
+		    </div>
+		    
+		
+	  </div>
+	  
+   
+
+	<script>	
+	function center_screen () {
+		var wh = window.innerHeight
+		var dh = $( 'div.container' ).height()
+		if (dh < wh) {
+			$( 'div.container' ).css('margin-top', (wh-dh)/3 + 'px');		
+		} else {
+			$( 'div.container' ).css('margin-top','0px');		
+		}
+	}
+	
+	$( window ).resize(center_screen);
+	center_screen();
+	
+	$(document).ready( function () {
+	    $("div.sektor-panel").click( function () {
+			window.location.href = '/?s=' + $(this).data('sektor');	        
+	    } );
+	    
+	});	    
+	
+		
+	</script>
+
+	
+	<script>	
+	function supports_canvas() {
+ 		return !!document.createElement('canvas').getContext;
+	}
+	function open_url_new_tab(url) {
+	  var win = window.open(url, '_blank');
+	  win.focus();
+	}   
+	if (!supports_canvas()) {
+		document.getElementById("ObsBrows").style.display = "inline";
+	}
+	$('#searchButton').on('click', function (e) {
+        $("#searchForm").submit();
+	});
+	</script>
+
+    </div>
+    
+    <nav class="navbar navbar-expand-md navbar-s2-bottom bg-white px-4">
+        <ul class="navbar-nav">
+        <li lass="nav-item">© Národná banka Slovenska</li>
+        </ul>
+        <ul class="navbar-nav ml-auto">
+        
+        <li lass="nav-item"><a class="nav-link" href="https://www.nbs.sk/sk/disclaimer-sk" target="_blank">Podmienky používania</a></li>
+        <li lass="nav-item"><a class="nav-link" href="https://www.nbs.sk/sk/vyhlasenie-o-pristupnosti" target="_blank">Vyhlásenie o prístupnosti</a></li>
+        <li lass="nav-item"><a class="nav-link" href="https://www.nbs.sk/sk/ochrana-osobnych-udajov" target="_blank">Ochrana osobných údajov</a></li>
+        
+        </ul>
+    </nav>
+  <script>
+	function set_language() {
+		const langPattern = /^\/([a-z]{2})\//;
+		$('input[name="next"]').val($('input[name="next"]').val().replace(langPattern, '/'+$('input[name="language"]').val()+'/'));
+	    $('#set_lang_frm').submit();
+	};  
+	
+	
+	$(document).ready( function () {
+		
+	});
+  </script>
+  </body>
+</html>
+

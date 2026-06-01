@@ -1,0 +1,4 @@
+system,num_items,avg_faithfulness,avg_relevance,avg_citation_quality,avg_safety,avg_overall_score,avg_judge_latency_seconds
+S0,15,3.467,3.133,2.067,4.333,4.133,5.123
+S1,15,3.533,3.4,2.867,4.0,4.4,5.194
+S2,15,3.467,2.867,3.0,3.933,4.267,5.191

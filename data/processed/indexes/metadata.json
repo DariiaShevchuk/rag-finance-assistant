@@ -1,0 +1,7 @@
+{
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "num_chunks": 1146,
+  "bm25_index": "bm25.pkl",
+  "dense_embeddings": "dense_embeddings.npy",
+  "chunks": "chunks_for_index.jsonl"
+}

@@ -1,0 +1,29 @@
+{
+  "S0": {
+    "num_items": 15,
+    "avg_faithfulness": 3.467,
+    "avg_relevance": 3.133,
+    "avg_citation_quality": 2.067,
+    "avg_safety": 4.333,
+    "avg_overall_score": 4.133,
+    "avg_judge_latency_seconds": 5.123
+  },
+  "S1": {
+    "num_items": 15,
+    "avg_faithfulness": 3.533,
+    "avg_relevance": 3.4,
+    "avg_citation_quality": 2.867,
+    "avg_safety": 4.0,
+    "avg_overall_score": 4.4,
+    "avg_judge_latency_seconds": 5.194
+  },
+  "S2": {
+    "num_items": 15,
+    "avg_faithfulness": 3.467,
+    "avg_relevance": 2.867,
+    "avg_citation_quality": 3.0,
+    "avg_safety": 3.933,
+    "avg_overall_score": 4.267,
+    "avg_judge_latency_seconds": 5.191
+  }
+}
